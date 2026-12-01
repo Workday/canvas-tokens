@@ -28,7 +28,7 @@
         }
       },
       "darker": {
-        "$value": "{neutral.975}",
+        "$value": "{brand.neutral.975}",
         "$type": "color",
         "$extensions": {
           "sana.canvas.tokens": {
@@ -41,7 +41,7 @@
         }
       },
       "darkest": {
-        "$value": "{neutral.975}",
+        "$value": "{brand.neutral.975}",
         "$type": "color",
         "$extensions": {
           "sana.canvas.tokens": {
