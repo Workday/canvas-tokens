@@ -134,22 +134,31 @@ const toUnion = (values: string[]) =>
   values.length ? values.map(value => `'${value}'`).join(' | ') : 'never';
 
 /** Text of the lookup of the level an id keeps in its variable name, none without levels */
-const getLevelText = ({simpleNames, palettes}: Config) =>
-  simpleNames
+const getLevelText = ({simpleNames, palettes, tokens}: Config) => {
+  const sysRoots = [
+    ...new Set(
+      tokens
+        .map(({id}) => id.split('.')[0])
+        .filter(root => !LEVELS.includes(root) && !palettes.includes(root))
+    ),
+  ];
+  return simpleNames
     ? ''
     : `const levels = ${JSON.stringify(LEVELS)};
 const palettes = ${JSON.stringify(palettes)};
+const sysRoots = ${JSON.stringify(sysRoots)};
 
-// Tokens of the root files keep their level, except for system and palette tokens
+// Only palette and system tokens have a level, any other token (e.g. a removed one) has none
 const getLevel = id => {
   const [root, second] = id.split('.');
-  if (levels.includes(root)) return '';
   // Dark palettes are \`--<prefix>-base-palette-dark-<name>-<step>\`
   if (root === 'dark' && palettes.includes(second)) return 'base-palette-';
-  return palettes.includes(root) ? 'base-palette-' : 'sys-';
+  if (palettes.includes(root)) return 'base-palette-';
+  return sysRoots.includes(root) ? 'sys-' : '';
 };
 
 `;
+};
 
 /** Text of the object of the ids each type token references */
 const getTypeTokensText = ({typeTokens}: Config) => {
@@ -301,6 +310,9 @@ export declare function token<T extends Token, F extends Fallback>(
   token: T,
   fallback: F
 ): \`var(\${Tokens[T]}, \${FallbackVar<F>})\`;
+
+// Any other token (e.g. a removed one) gets a generated variable name, always a string
+export declare function token(token: string, fallback?: Fallback): string;
 `;
 };
 
