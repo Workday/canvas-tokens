@@ -1,5 +1,5 @@
 {
-  "icon": {
+  "system-icon": {
     "color": {
       "accent": {
         "$value": "{neutral.800}",
