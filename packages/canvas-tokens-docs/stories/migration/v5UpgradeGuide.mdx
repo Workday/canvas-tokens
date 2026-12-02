@@ -194,7 +194,6 @@ Here are the motion token changes in v5:
 #### Other tokens adjustments
 
 - Three opacity values changed to align with Sana:
-
   - `base.opacity.100` rose from 0.08 to 0.10,
   - `system.opacity.accent.hover` rose from 0.045 to 0.18,
   - `system.opacity.accent.pressed` rose from 0.118 to 0.36.
@@ -277,12 +276,11 @@ replacement when your team has time. The table lists each deprecated name with i
 
 | Deprecated                                         | Replacement                                       | Notes                                                            |
 | -------------------------------------------------- | ------------------------------------------------- | ---------------------------------------------------------------- |
-| `base.shadow.x.100` and `base.shadow.x.200`        | `base.shadow.x.key` and `base.shadow.x.ambient`   | Clearer names for the two shadow layers. These were added in v5. |
-| `base.letter.spacing` 50, 100, 150, 200            | `base.letter.spacing` 1 to 12                     | One consistent 1 to 12 scale.                                    |
+| `base.letter-spacing` 50, 100, 150, 200            | `base.letter-spacing` 1 to 12                     | One consistent 1 to 12 scale.                                    |
 | `base.opacity` 250, 300 and 500                    | `base.opacity` 200, 400 and 840                   | Closest steps on the opacity scale.                              |
 | `component.expressive.icon.*`                      | None                                              | Expressive icons are being retired. Plan to remove this styling. |
 | `breakpoints.x`                                    | `breakpoint.x`                                    | Singular name, matching the other object names.                  |
-| `font.weight.normal`                               | `font.weight.regular`                             | Matches the standard weight naming.                              |
+| `font-weight.normal`                               | `font-weight.regular`                             | Matches the standard weight naming.                              |
 | `opacity.shadow.first` and `opacity.shadow.second` | Shadow tokens                                     | Shadow values have their own tokens.                             |
 | `color.shadow.base` and `color.shadow.ambient`     | `color.shadow.N.key` and `color.shadow.N.ambient` | Shadow colors are numbered by level.                             |
 
@@ -338,7 +336,7 @@ using them should define it.
 #### Base type tokens: font size and line height
 
 The numbered base font-size and line-height scales are removed. There were 15 font-size names and 13
-line-height names. Use the named size tokens by role instead. For example, `body-md` replaces the
+line-height names. Use the named size tokens by role instead. For example, `body.md` replaces the
 numbered steps for body text. Set both the size and the line height from the same role.
 
 #### Old utility tokens and renamed tokens
@@ -381,11 +379,11 @@ count in each version and what to use now.
 
 | Group             | v4 names | v5 names | What to use in v5                                                               |
 | ----------------- | -------- | -------- | ------------------------------------------------------------------------------- |
-| `bg` (background) | 51       | 2        | Surface tokens. `bg-default` and `bg-alt-default` remain.                       |
+| `bg` (background) | 51       | 2        | Surface tokens. `bg.default` and `bg.alt.default` remain.                       |
 | `text`            | 32       | 0        | Foreground (`fg`) tokens                                                        |
 | `icon`            | 28       | 0        | Foreground (`fg`) tokens                                                        |
 | `static`          | 41       | 0        | Base palette tokens, for fixed colors that do not change with the theme         |
-| `fg` (foreground) | 45       | 20       | Remaining `fg` roles, such as `fg-ai`, `fg-contrast`, `fg-danger` and `fg-info` |
+| `fg` (foreground) | 45       | 20       | Remaining `fg` roles, such as `fg.ai`, `fg.contrast`, `fg.danger` and `fg.info` |
 | `border`          | 23       | 13       | Remaining border roles                                                          |
 | `surface`         | 32       | 32       | Same count; several values changed (see Token Values Changes)                   |
 | `shadow` color    | 5        | 14       | Numbered key and ambient shadow colors                                          |
