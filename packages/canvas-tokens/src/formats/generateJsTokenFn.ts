@@ -311,8 +311,12 @@ export declare function token<T extends Token, F extends Fallback>(
   fallback: F
 ): \`var(\${Tokens[T]}, \${FallbackVar<F>})\`;
 
-// Any other token (e.g. a removed one) gets a generated variable name, always a string
-export declare function token(token: string, fallback?: Fallback): string;
+// A dynamic (widened) string gets a generated variable name. String literals stay checked,
+// so a typo is a type error. A removed token can still be used with \`as any\`
+export declare function token<T extends string>(
+  token: string extends T ? T : never,
+  fallback?: Fallback
+): string;
 `;
 };
 
