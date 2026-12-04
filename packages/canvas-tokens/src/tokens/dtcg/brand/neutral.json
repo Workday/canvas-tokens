@@ -1,6 +1,19 @@
 {
   "brand": {
     "neutral": {
+      "0": {
+        "$value": "{neutral.0}",
+        "$type": "color",
+        "$extensions": {
+          "sana.canvas.tokens": {
+            "modes": {
+              "dark": {
+                "$value": "{dark.neutral.0}"
+              }
+            }
+          }
+        }
+      },
       "25": {
         "$value": "{neutral.25}",
         "$type": "color",

@@ -1,0 +1,277 @@
+/*
+This file contains the legacy system CSS variables for the Canvas design system.
+It is provided for backward compatibility and should not be used in new projects.
+Variables have been removed in v5 and should be migrated to a new token.
+*/
+
+:root {
+  --cnvs-sys-breakpoints-l: 1024px; /* use --cnvs-sys-breakpoints-lg instead */
+  --cnvs-sys-breakpoints-m: 768px; /* use --cnvs-sys-breakpoints-md instead */
+  --cnvs-sys-breakpoints-s: 320px; /* use --cnvs-sys-breakpoints-sm instead */
+
+  --cnvs-sys-color-static-amber-soft: var(--cnvs-base-palette-amber-100); /* use --cnvs-base-palette-amber-100 instead */
+  --cnvs-sys-color-static-amber-strongest: var(--cnvs-base-palette-amber-950); /* use --cnvs-base-palette-amber-950 instead */
+  --cnvs-sys-color-static-amber-softer: var(--cnvs-base-palette-amber-50); /* use --cnvs-base-palette-amber-50 instead */
+  --cnvs-sys-color-static-amber-stronger: var(--cnvs-base-palette-amber-600); /* use --cnvs-base-palette-amber-600 instead */
+  --cnvs-sys-color-static-amber-strong: var(--cnvs-base-palette-amber-500); /* use --cnvs-base-palette-amber-500 instead */
+  --cnvs-sys-color-static-amber-softest: var(--cnvs-base-palette-amber-25); /* use --cnvs-base-palette-amber-25 instead */
+  --cnvs-sys-color-static-amber-default: var(--cnvs-base-palette-amber-400); /* use --cnvs-base-palette-amber-400 instead */
+  --cnvs-sys-color-static-gray-softer: var(--cnvs-base-palette-slate-100); /* use --cnvs-base-palette-slate-100 instead */
+  --cnvs-sys-color-static-gray-softest: var(--cnvs-base-palette-slate-50); /* use --cnvs-base-palette-slate-50 instead */
+  --cnvs-sys-color-static-gray-strongest: var(--cnvs-base-palette-slate-950); /* use --cnvs-base-palette-slate-950 instead */
+  --cnvs-sys-color-static-gray-stronger: var(--cnvs-base-palette-slate-800); /* use --cnvs-base-palette-slate-800 instead */
+  --cnvs-sys-color-static-gray-strong: var(--cnvs-base-palette-slate-700); /* use --cnvs-base-palette-slate-700 instead */
+  --cnvs-sys-color-static-gray-soft: var(--cnvs-base-palette-slate-200); /* use --cnvs-base-palette-slate-200 instead */
+  --cnvs-sys-color-static-gray-default: var(--cnvs-base-palette-slate-600); /* use --cnvs-base-palette-slate-600 instead */
+  --cnvs-sys-color-static-black: var(--cnvs-base-palette-neutral-1000); /* use --cnvs-base-palette-neutral-1000 instead */
+  --cnvs-sys-color-static-white: var(--cnvs-base-palette-neutral-0); /* use --cnvs-base-palette-neutral-0 instead */
+  --cnvs-sys-color-static-red-softer: var(--cnvs-base-palette-red-50); /* use --cnvs-base-palette-red-50 instead */
+  --cnvs-sys-color-static-red-strongest: var(--cnvs-base-palette-red-950); /* use --cnvs-base-palette-red-950 instead */
+  --cnvs-sys-color-static-red-softest: var(--cnvs-base-palette-red-25); /* use --cnvs-base-palette-red-25 instead */
+  --cnvs-sys-color-static-red-stronger: var(--cnvs-base-palette-red-800); /* use --cnvs-base-palette-red-800 instead */
+  --cnvs-sys-color-static-red-strong: var(--cnvs-base-palette-red-700); /* use --cnvs-base-palette-red-700 instead */
+  --cnvs-sys-color-static-red-soft: var(--cnvs-base-palette-red-100); /* use --cnvs-base-palette-red-100 instead */
+  --cnvs-sys-color-static-red-default: var(--cnvs-base-palette-red-600); /* use --cnvs-base-palette-red-600 instead */
+  --cnvs-sys-color-static-green-strongest: var(--cnvs-base-palette-green-950); /* use --cnvs-base-palette-green-950 instead */
+  --cnvs-sys-color-static-green-softest: var(--cnvs-base-palette-green-25); /* use --cnvs-base-palette-green-25 instead */
+  --cnvs-sys-color-static-green-stronger: var(--cnvs-base-palette-green-800); /* use --cnvs-base-palette-green-800 instead */
+  --cnvs-sys-color-static-green-softer: var(--cnvs-base-palette-green-50); /* use --cnvs-base-palette-green-50 instead */
+  --cnvs-sys-color-static-green-strong: var(--cnvs-base-palette-green-700); /* use --cnvs-base-palette-green-700 instead */
+  --cnvs-sys-color-static-green-soft: var(--cnvs-base-palette-green-100); /* use --cnvs-base-palette-green-100 instead */
+  --cnvs-sys-color-static-green-default: var(--cnvs-base-palette-green-600); /* use --cnvs-base-palette-green-600 instead */
+  --cnvs-sys-color-static-blue-strongest: var(--cnvs-base-palette-blue-950); /* use --cnvs-base-palette-blue-950 instead */
+  --cnvs-sys-color-static-blue-soft: var(--cnvs-base-palette-blue-100); /* use --cnvs-base-palette-blue-100 instead */
+  --cnvs-sys-color-static-blue-softer: var(--cnvs-base-palette-blue-50); /* use --cnvs-base-palette-blue-50 instead */
+  --cnvs-sys-color-static-blue-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-base-palette-blue-800 instead */
+  --cnvs-sys-color-static-blue-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-base-palette-blue-700 instead */
+  --cnvs-sys-color-static-blue-softest: var(--cnvs-base-palette-blue-25); /* use --cnvs-base-palette-blue-25 instead */
+  --cnvs-sys-color-static-blue-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-base-palette-blue-600 instead */
+  --cnvs-sys-color-static-orange-strong: var(--cnvs-base-palette-amber-500); /* use --cnvs-base-palette-amber-500 instead */
+  --cnvs-sys-color-static-orange-soft: var(--cnvs-base-palette-amber-100); /* use --cnvs-base-palette-amber-100 instead */
+  --cnvs-sys-color-static-orange-default: var(--cnvs-base-palette-amber-400); /* use --cnvs-base-palette-amber-400 instead */
+  --cnvs-sys-color-static-gold-stronger: var(--cnvs-base-palette-amber-600); /* use --cnvs-base-palette-amber-600 instead */
+
+  --cnvs-sys-color-border-container: var(--cnvs-base-palette-slate-300); /* use --cnvs-sys-color-border-default instead */
+  --cnvs-sys-color-border-primary-default: var(--cnvs-base-palette-blue-500); /* use --cnvs-sys-color-brand-border-primary instead */
+  --cnvs-sys-color-border-divider: var(--cnvs-base-palette-slate-200); /* use --cnvs-sys-color-border-default instead */
+  --cnvs-sys-color-border-caution-strong: var(--cnvs-base-palette-amber-500); /* use --cnvs-sys-color-brand-border-caution instead */
+  --cnvs-sys-color-border-caution-default: var(--cnvs-base-palette-amber-400); /* use --cnvs-sys-color-brand-border-caution instead */
+  --cnvs-sys-color-border-critical-default: var(--cnvs-base-palette-red-500); /* use --cnvs-sys-color-brand-border-critical instead */
+  --cnvs-sys-color-border-contrast-strong: var(--cnvs-base-palette-neutral-950); /* use --cnvs-sys-color-border-contrast-default instead */
+  --cnvs-sys-color-border-input-inverse: var(--cnvs-base-palette-neutral-0); /* use --cnvs-sys-color-border-inverse-default instead */
+  --cnvs-sys-color-border-input-strong: var(--cnvs-base-palette-slate-700); /* use --cnvs-sys-color-border-input-hover instead */
+  --cnvs-sys-color-border-input-disabled: var(--cnvs-base-palette-slate-400); /* use --cnvs-sys-color-border-input-default with --cnvs-sys-opacity-disabled instead */
+  --cnvs-sys-color-fg-positive-stronger: var(--cnvs-base-palette-green-800); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-fg-positive-strong: var(--cnvs-base-palette-green-700); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-fg-positive-soft: var(--cnvs-base-palette-green-400); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-fg-positive-softer: var(--cnvs-base-palette-green-200); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-fg-positive-default: var(--cnvs-base-palette-green-600); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-fg-info-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-fg-info-strong instead */
+  --cnvs-sys-color-fg-info-soft: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-fg-info-softer: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-fg-caution-softer: var(--cnvs-base-palette-amber-500); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-fg-caution-stronger: var(--cnvs-base-palette-amber-975); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-fg-caution-soft: var(--cnvs-base-palette-amber-700); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-fg-caution-strong: var(--cnvs-base-palette-amber-950); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-fg-caution-default: var(--cnvs-base-palette-amber-900); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-fg-primary-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-fg-primary-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-fg-primary-softer: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-fg-primary-soft: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-fg-primary-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-fg-muted-soft: var(--cnvs-base-palette-slate-400); /* use --cnvs-sys-color-fg-disabled instead */
+  --cnvs-sys-color-fg-muted-stronger: var(--cnvs-base-palette-slate-800); /* use --cnvs-sys-color-fg-muted-strong instead */
+  --cnvs-sys-color-fg-critical-softer: var(--cnvs-base-palette-red-200); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-fg-critical-soft: var(--cnvs-base-palette-red-400); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-fg-critical-stronger: var(--cnvs-base-palette-red-800); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-fg-critical-strong: var(--cnvs-base-palette-red-700); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-fg-critical-default: var(--cnvs-base-palette-red-600); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-icon-info-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-fg-info-strong instead */
+  --cnvs-sys-color-icon-info-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-sys-color-fg-info-strong instead */
+  --cnvs-sys-color-icon-info-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-icon-disabled: var(--cnvs-base-palette-slate-400); /* use --cnvs-sys-color-fg-disabled instead */
+  --cnvs-sys-color-icon-caution-softer: var(--cnvs-base-palette-amber-500); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-icon-caution-soft: var(--cnvs-base-palette-amber-700); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-icon-caution-stronger: var(--cnvs-base-palette-amber-975); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-icon-caution-strong: var(--cnvs-base-palette-amber-950); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-icon-caution-default: var(--cnvs-base-palette-amber-900); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-icon-critical-softer: var(--cnvs-base-palette-red-200); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-icon-critical-soft: var(--cnvs-base-palette-red-400); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-icon-critical-stronger: var(--cnvs-base-palette-red-800); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-icon-critical-strong: var(--cnvs-base-palette-red-700); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-icon-critical-default: var(--cnvs-base-palette-red-600); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-icon-positive-softer: var(--cnvs-base-palette-green-200); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-icon-positive-soft: var(--cnvs-base-palette-green-400); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-icon-positive-stronger: var(--cnvs-base-palette-green-800); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-icon-positive-strong: var(--cnvs-base-palette-green-700); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-icon-positive-default: var(--cnvs-base-palette-green-600); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-icon-primary-softer: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-icon-primary-soft: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-icon-primary-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-icon-primary-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-icon-primary-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-icon-inverse: var(--cnvs-base-palette-neutral-0); /* use --cnvs-sys-color-fg-inverse instead */
+  --cnvs-sys-color-icon-strong: var(--cnvs-base-palette-neutral-900); /* use --cnvs-sys-color-fg-muted-strong instead */
+  --cnvs-sys-color-icon-soft: var(--cnvs-base-palette-slate-600); /* use --cnvs-sys-color-fg-muted-default instead */
+  --cnvs-sys-color-icon-default: var(--cnvs-base-palette-neutral-800); /* use --cnvs-sys-color-fg-default instead */
+  --cnvs-sys-color-text-info-softer: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-text-info-soft: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-text-info-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-fg-info-strong instead */
+  --cnvs-sys-color-text-info-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-sys-color-fg-info-strong instead */
+  --cnvs-sys-color-text-info-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-fg-info-default instead */
+  --cnvs-sys-color-text-positive-softer: var(--cnvs-base-palette-green-200); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-text-positive-soft: var(--cnvs-base-palette-green-400); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-text-positive-stronger: var(--cnvs-base-palette-green-800); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-text-positive-strong: var(--cnvs-base-palette-green-700); /* use --cnvs-sys-color-brand-fg-positive-strong instead */
+  --cnvs-sys-color-text-positive-default: var(--cnvs-base-palette-green-600); /* use --cnvs-sys-color-brand-fg-positive-default instead */
+  --cnvs-sys-color-text-ai: var(--cnvs-base-palette-blue-950); /* use --cnvs-sys-color-fg-ai instead */
+  --cnvs-sys-color-text-caution-softer: var(--cnvs-base-palette-amber-200); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-text-caution-stronger: var(--cnvs-base-palette-amber-975); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-text-caution-soft: var(--cnvs-base-palette-amber-400); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-text-caution-strong: var(--cnvs-base-palette-amber-950); /* use --cnvs-sys-color-brand-fg-caution-strong instead */
+  --cnvs-sys-color-text-caution-default: var(--cnvs-base-palette-amber-900); /* use --cnvs-sys-color-brand-fg-caution-default instead */
+  --cnvs-sys-color-text-primary-softer: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-text-primary-soft: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-text-primary-stronger: var(--cnvs-base-palette-blue-800); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-text-primary-strong: var(--cnvs-base-palette-blue-700); /* use --cnvs-sys-color-brand-fg-primary-strong instead */
+  --cnvs-sys-color-text-primary-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-brand-fg-primary-default instead */
+  --cnvs-sys-color-text-critical-softer: var(--cnvs-base-palette-red-200); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-text-critical-soft: var(--cnvs-base-palette-red-400); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-text-critical-stronger: var(--cnvs-base-palette-red-800); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-text-critical-strong: var(--cnvs-base-palette-red-700); /* use --cnvs-sys-color-brand-fg-critical-strong instead */
+  --cnvs-sys-color-text-critical-default: var(--cnvs-base-palette-red-600); /* use --cnvs-sys-color-brand-fg-critical-default instead */
+  --cnvs-sys-color-text-inverse: var(--cnvs-base-palette-neutral-0); /* use --cnvs-sys-color-fg-inverse instead */
+  --cnvs-sys-color-text-hint: var(--cnvs-base-palette-slate-600); /* use --cnvs-sys-color-fg-muted-default instead */
+  --cnvs-sys-color-text-disabled: var(--cnvs-base-palette-slate-400); /* use --cnvs-sys-color-fg-disabled instead */
+  --cnvs-sys-color-text-stronger: var(--cnvs-base-palette-neutral-950); /* use --cnvs-sys-color-fg-strong instead */
+  --cnvs-sys-color-text-strong: var(--cnvs-base-palette-neutral-900); /* use --cnvs-sys-color-fg-strong instead */
+  --cnvs-sys-color-text-default: var(--cnvs-base-palette-neutral-800); /* use --cnvs-sys-color-fg-default instead */
+  --cnvs-sys-color-bg-info-stronger: var(--cnvs-base-palette-blue-800); /* use  color-mix of --cnvs-sys-color-accent-info and --cnvs-sys-color-accent-overlay-pressed instead */
+  --cnvs-sys-color-bg-info-strong: var(--cnvs-base-palette-blue-700); /* use  color-mix of --cnvs-sys-color-accent-info and --cnvs-sys-color-accent-overlay-hover instead */
+  --cnvs-sys-color-bg-info-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-accent-info instead */
+  --cnvs-sys-color-bg-info-soft: var(--cnvs-base-palette-blue-100); /* use --cnvs-sys-color-surface-info-default instead */
+  --cnvs-sys-color-bg-info-softer: var(--cnvs-base-palette-blue-50); /* use --cnvs-sys-color-surface-info-default instead */
+  --cnvs-sys-color-bg-info-softest: var(--cnvs-base-palette-blue-25); /* use --cnvs-sys-color-surface-info-default instead */
+  --cnvs-sys-color-bg-ai-strongest: var(--cnvs-base-palette-blue-950); /* use --cnvs-sys-color-surface-ai-pressed instead */
+  --cnvs-sys-color-bg-ai-stronger: var(--cnvs-base-palette-blue-400); /* use --cnvs-sys-color-surface-ai-pressed instead */
+  --cnvs-sys-color-bg-ai-strong: var(--cnvs-base-palette-blue-200); /* use --cnvs-sys-color-surface-ai-hover instead */
+  --cnvs-sys-color-bg-ai-default: var(--cnvs-base-palette-blue-100); /* use --cnvs-sys-color-surface-ai-default instead */
+  --cnvs-sys-color-bg-critical-stronger: var(--cnvs-base-palette-red-800); /* use --cnvs-sys-color-brand-accent-critical instead */
+  --cnvs-sys-color-bg-critical-strong: var(--cnvs-base-palette-red-700); /* use --cnvs-sys-color-brand-accent-critical instead */
+  --cnvs-sys-color-bg-critical-default: var(--cnvs-base-palette-red-600); /* use --cnvs-sys-color-brand-accent-critical instead */
+  --cnvs-sys-color-bg-critical-soft: var(--cnvs-base-palette-red-100); /* use --cnvs-sys-color-surface-danger-default instead */
+  --cnvs-sys-color-bg-critical-softer: var(--cnvs-base-palette-red-50); /* use --cnvs-sys-color-surface-danger-default instead */
+  --cnvs-sys-color-bg-critical-softest: var(--cnvs-base-palette-red-25); /* use --cnvs-sys-color-surface-danger-default instead */
+  --cnvs-sys-color-bg-caution-stronger: var(--cnvs-base-palette-amber-600); /* use --cnvs-sys-color-brand-accent-caution instead */
+  --cnvs-sys-color-bg-caution-strong: var(--cnvs-base-palette-amber-500); /* use --cnvs-sys-color-brand-accent-caution instead */
+  --cnvs-sys-color-bg-caution-default: var(--cnvs-base-palette-amber-400); /* use --cnvs-sys-color-brand-accent-caution instead */
+  --cnvs-sys-color-bg-caution-soft: var(--cnvs-base-palette-amber-100); /* use --cnvs-sys-color-surface-warning-default instead */
+  --cnvs-sys-color-bg-caution-softer: var(--cnvs-base-palette-amber-50); /* use --cnvs-sys-color-surface-warning-default instead */
+  --cnvs-sys-color-bg-caution-softest: var(--cnvs-base-palette-amber-25); /* use --cnvs-sys-color-surface-warning-default instead */
+  --cnvs-sys-color-bg-positive-stronger: var(--cnvs-base-palette-green-800); /* use --cnvs-sys-color-brand-accent-positive instead */
+  --cnvs-sys-color-bg-positive-strong: var(--cnvs-base-palette-green-700); /* use --cnvs-sys-color-brand-accent-positive instead */
+  --cnvs-sys-color-bg-positive-default: var(--cnvs-base-palette-green-600); /* use --cnvs-sys-color-brand-accent-positive instead */
+  --cnvs-sys-color-bg-positive-soft: var(--cnvs-base-palette-green-100); /* use --cnvs-sys-color-surface-success-default instead */
+  --cnvs-sys-color-bg-positive-softer: var(--cnvs-base-palette-green-50); /* use --cnvs-sys-color-surface-success-default instead */
+  --cnvs-sys-color-bg-positive-softest: var(--cnvs-base-palette-green-25); /* use --cnvs-sys-color-surface-success-default instead */
+  --cnvs-sys-color-bg-contrast-strong: var(--cnvs-base-palette-neutral-950); /* use --cnvs-sys-color-surface-contrast-strong instead */
+  --cnvs-sys-color-bg-contrast-default: var(--cnvs-base-palette-neutral-900); /* use --cnvs-sys-color-surface-contrast-default instead */
+  --cnvs-sys-color-bg-muted-strong: var(--cnvs-base-palette-slate-700); /* use --cnvs-sys-color-accent-muted-default instead */
+  --cnvs-sys-color-bg-muted-default: var(--cnvs-base-palette-slate-600); /* use --cnvs-sys-color-accent-muted-default instead */
+  --cnvs-sys-color-bg-muted-soft: var(--cnvs-base-palette-slate-500); /* use --cnvs-sys-color-accent-muted-soft instead */
+  --cnvs-sys-color-bg-muted-softer: var(--cnvs-base-palette-slate-400); /* use --cnvs-sys-color-accent-muted-soft instead */
+  --cnvs-sys-color-bg-alt-stronger: var(--cnvs-base-palette-slate-300); /* use --cnvs-sys-color-surface-alt-default instead */
+  --cnvs-sys-color-bg-alt-strong: var(--cnvs-base-palette-slate-200); /* use --cnvs-sys-color-surface-alt-default instead */
+  --cnvs-sys-color-bg-alt-soft: var(--cnvs-base-palette-slate-50); /* use --cnvs-sys-color-surface-alt-default instead */
+  --cnvs-sys-color-bg-alt-softer: var(--cnvs-base-palette-slate-25); /* use --cnvs-sys-color-surface-raised instead */
+  --cnvs-sys-color-bg-translucent: oklch(
+    from var(--cnvs-base-palette-neutral-1000) l c h / var(--cnvs-base-opacity-500)
+  ); /* use --cnvs-sys-color-surface-contrast-default instead */
+  --cnvs-sys-color-bg-overlay: oklch(
+    from var(--cnvs-base-palette-neutral-1000) l c h / var(--cnvs-base-opacity-400)
+  ); /* use --cnvs-sys-color-surface-overlay-scrim instead */
+  --cnvs-sys-color-bg-transparent-stronger: oklch(
+    from var(--cnvs-base-palette-neutral-1000) l c h / var(--cnvs-base-opacity-250)
+  ); /* use --cnvs-sys-color-surface-overlay-pressed instead */
+  --cnvs-sys-color-bg-transparent-strong: oklch(
+    from var(--cnvs-base-palette-neutral-1000) l c h / var(--cnvs-base-opacity-100)
+  ); /* use --cnvs-sys-color-surface-overlay-hover instead */
+  --cnvs-sys-color-bg-transparent-default: transparent; /* use --cnvs-sys-color-surface-transparent instead */
+  --cnvs-sys-color-bg-primary-stronger: var(--cnvs-base-palette-blue-800); /* use color-mix of --cnvs-sys-color-brand-surface-primary-default and --cnvs-sys-color-accent-overlay-pressed instead */
+  --cnvs-sys-color-bg-primary-strong: var(--cnvs-base-palette-blue-700); /* use color-mix of --cnvs-sys-color-brand-surface-primary-default and --cnvs-sys-color-accent-overlay-hover instead */
+  --cnvs-sys-color-bg-primary-default: var(--cnvs-base-palette-blue-600); /* use --cnvs-sys-color-brand-surface-primary-default instead */
+  --cnvs-sys-color-bg-primary-soft: var(--cnvs-base-palette-blue-100); /* use --cnvs-sys-color-brand-surface-primary-default instead */
+  --cnvs-sys-color-bg-primary-softer: var(--cnvs-base-palette-blue-50); /* use --cnvs-sys-color-brand-surface-primary-default instead */
+  --cnvs-sys-color-bg-primary-softest: var(--cnvs-base-palette-blue-25); /* use --cnvs-sys-color-brand-surface-primary-default instead */
+
+  --cnvs-sys-line-height-title-large: var(--cnvs-base-line-height-600); /* use --cnvs-sys-line-height-title-lg instead */
+  --cnvs-sys-line-height-title-medium: var(--cnvs-base-line-height-500); /* use --cnvs-sys-line-height-title-md instead */
+  --cnvs-sys-line-height-title-small: var(--cnvs-base-line-height-400); /* use --cnvs-sys-line-height-title-sm instead */
+  --cnvs-sys-line-height-heading-large: var(--cnvs-base-line-height-350); /* use --cnvs-sys-line-height-heading-lg instead */
+  --cnvs-sys-line-height-heading-medium: var(--cnvs-base-line-height-300); /* use --cnvs-sys-line-height-heading-md instead */
+  --cnvs-sys-line-height-heading-small: var(--cnvs-base-line-height-250); /* use --cnvs-sys-line-height-heading-sm instead */
+  --cnvs-sys-line-height-body-large: var(--cnvs-base-line-height-200); /* use --cnvs-sys-line-height-body-lg instead */
+  --cnvs-sys-line-height-body-medium: var(--cnvs-base-line-height-200); /* use --cnvs-sys-line-height-body-md instead */
+  --cnvs-sys-line-height-body-small: var(--cnvs-base-line-height-150); /* use --cnvs-sys-line-height-body-sm instead */
+  --cnvs-sys-line-height-subtext-large: var(--cnvs-base-line-height-100); /* use --cnvs-sys-line-height-subtext-lg instead */
+  --cnvs-sys-line-height-subtext-medium: var(--cnvs-base-line-height-50); /* use --cnvs-sys-line-height-subtext-md instead */
+  --cnvs-sys-line-height-subtext-small: var(--cnvs-base-line-height-50); /* use --cnvs-sys-line-height-subtext-sm instead */
+
+  --cnvs-sys-space-zero: 0; /* use --cnvs-sys-size-none (for general spacing) / --cnvs-sys-gap-none (for outer spacing) / --cnvs-sys-padding-none (for inner spacing) instead */
+  --cnvs-sys-space-x20: calc(var(--cnvs-base-unit) * 20); /* use --cnvs-base-size-1000 instead */
+  --cnvs-sys-space-x16: calc(
+    var(--cnvs-base-unit) * 16
+  ); /* use --cnvs-sys-size-xxl (for general spacing) / --cnvs-sys-gap-xxl (for outer spacing) / --cnvs-base-size-800 instead */
+  --cnvs-sys-space-x14: calc(
+    var(--cnvs-base-unit) * 14
+  ); /* use --cnvs-sys-size-xl / --cnvs-base-size-700 instead */
+  --cnvs-sys-space-x10: calc(
+    var(--cnvs-base-unit) * 10
+  ); /* use --cnvs-sys-size-md / --cnvs-base-size-600 instead */
+  --cnvs-sys-space-x8: calc(
+    var(--cnvs-base-unit) * 8
+  ); /* use --cnvs-sys-size-sm (for general spacing) / --cnvs-sys-gap-xl (for outer spacing) / --cnvs-sys-padding-xxl (for inner spacing) / --cnvs-base-size-400 instead */
+  --cnvs-sys-space-x6: calc(
+    var(--cnvs-base-unit) * 6
+  ); /* use --cnvs-sys-size-xs (for general spacing) / --cnvs-sys-gap-lg (for outer spacing) / --cnvs-sys-padding-xl (for inner spacing) / --cnvs-base-size-300 instead */
+  --cnvs-sys-space-x5: calc(
+    var(--cnvs-base-unit) * 5
+  ); /* use --cnvs-sys-size-xxs (for general spacing) / --cnvs-sys-padding-lg (for inner spacing) / --cnvs-base-size-250 instead */
+  --cnvs-sys-space-x4: calc(
+    var(--cnvs-base-unit) * 4
+  ); /* use --cnvs-sys-size-xxxs (for general spacing) / --cnvs-sys-gap-md (for outer spacing) / --cnvs-sys-padding-md (for inner spacing) / --cnvs-base-size-200 instead */
+  --cnvs-sys-space-x3: calc(
+    var(--cnvs-base-unit) * 3
+  ); /* use --cnvs-sys-padding-sm (for inner spacing) / --cnvs-base-size-150 instead */
+  --cnvs-sys-space-x2: calc(
+    var(--cnvs-base-unit) * 2
+  ); /* use --cnvs-sys-gap-sm (for outer spacing) / --cnvs-sys-padding-xs (for inner spacing) / --cnvs-base-size-100 instead */
+  --cnvs-sys-space-x1: var(--cnvs-base-unit); /* use --cnvs-sys-gap-xs (for outer spacing) / --cnvs-sys-padding-xxs (for inner spacing) / --cnvs-base-size-50 instead */
+  --cnvs-sys-space-half: calc(var(--cnvs-base-unit) * 0.5); /* use --cnvs-base-size-25 instead */
+
+  --cnvs-sys-shape-zero: var(--cnvs-sys-shape-none); /* use --cnvs-sys-shape-none instead */
+  --cnvs-sys-shape-round: calc(var(--cnvs-base-unit) * 250); /* use --cnvs-sys-shape-full instead */
+  --cnvs-sys-shape-x6: calc(var(--cnvs-base-unit) * 6); /* use --cnvs-sys-shape-xxl instead */
+  --cnvs-sys-shape-x4: calc(var(--cnvs-base-unit) * 4); /* use --cnvs-sys-shape-xl instead */
+  --cnvs-sys-shape-x2: calc(var(--cnvs-base-unit) * 2); /* use --cnvs-sys-shape-md instead */
+  --cnvs-sys-shape-x1-half: calc(var(--cnvs-base-unit) * 1.5); /* use --cnvs-sys-shape-sm instead */
+  --cnvs-sys-shape-x1: var(--cnvs-base-unit); /* use --cnvs-sys-shape-xs instead */
+  --cnvs-sys-shape-half: calc(var(--cnvs-base-unit) * 0.5); /* use --cnvs-base-size-25 instead */
+
+  --cnvs-sys-color-shadow-default: var(--cnvs-sys-color-shadow-base); /* do not use that directly, replace with other semantic color */
+  --cnvs-sys-color-shadow-2: var(--cnvs-sys-color-shadow-ambient); /* do not use that directly, replace with other semantic color */
+  --cnvs-sys-color-shadow-1: var(--cnvs-sys-color-shadow-base); /* do not use that directly, replace with other semantic color */
+
+  --cnvs-sys-font-size-subtext-small: var(--cnvs-base-font-size-25); /* use --cnvs-sys-font-size-subtext-sm instead */
+  --cnvs-sys-font-size-subtext-medium: var(--cnvs-base-font-size-50); /* use --cnvs-sys-font-size-subtext-md instead */
+  --cnvs-sys-font-size-subtext-large: var(--cnvs-base-font-size-75); /* use --cnvs-sys-font-size-subtext-lg instead */
+  --cnvs-sys-font-size-body-small: var(--cnvs-base-font-size-100); /* use --cnvs-sys-font-size-body-sm instead */
+  --cnvs-sys-font-size-body-medium: var(--cnvs-base-font-size-125); /* use --cnvs-sys-font-size-body-md instead */
+  --cnvs-sys-font-size-body-large: var(--cnvs-base-font-size-150); /* use --cnvs-sys-font-size-body-lg instead */
+  --cnvs-sys-font-size-heading-small: var(--cnvs-base-font-size-200); /* use --cnvs-sys-font-size-heading-sm instead */
+  --cnvs-sys-font-size-heading-medium: var(--cnvs-base-font-size-250); /* use --cnvs-sys-font-size-heading-md instead */
+  --cnvs-sys-font-size-heading-large: var(--cnvs-base-font-size-300); /* use --cnvs-sys-font-size-heading-lg instead */
+  --cnvs-sys-font-size-title-small: var(--cnvs-base-font-size-400); /* use --cnvs-sys-font-size-title-sm instead */
+  --cnvs-sys-font-size-title-medium: var(--cnvs-base-font-size-500); /* use --cnvs-sys-font-size-title-md instead */
+  --cnvs-sys-font-size-title-large: var(--cnvs-base-font-size-600); /* use --cnvs-sys-font-size-title-lg instead */
+}

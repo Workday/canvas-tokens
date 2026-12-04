@@ -1,0 +1,52 @@
+/*
+This file contains the legacy brand CSS variables for the Canvas design system.
+It is provided for backward compatibility and should not be used in new projects.
+Variables have been removed in v5 and should be migrated to a new token.
+*/
+
+:root {
+  --cnvs-brand-common-alert-outer: var(--cnvs-base-palette-amber-500); /* use --cnvs-brand-common-caution-outer instead */
+  --cnvs-brand-common-alert-inner: var(--cnvs-base-palette-amber-400); /* use --cnvs-brand-common-caution-inner instead */
+  --cnvs-brand-common-error-inner: var(--cnvs-base-palette-red-500); /* use --cnvs-brand-common-critical instead */
+  --cnvs-brand-common-focus-outline: var(--cnvs-base-palette-blue-500); /* use --cnvs-brand-common-focus instead */
+
+  --cnvs-brand-neutral-light: var(--cnvs-base-palette-neutral-200); /* use --cnvs-brand-neutral-200 instead */
+  --cnvs-brand-neutral-lighter: var(--cnvs-base-palette-neutral-50); /* use --cnvs-brand-neutral-50 instead */
+  --cnvs-brand-neutral-accent: var(--cnvs-base-palette-neutral-0); /* use --cnvs-brand-neutral-0 instead */
+  --cnvs-brand-neutral-darkest: var(--cnvs-base-palette-neutral-800); /* use --cnvs-brand-neutral-800 instead */
+  --cnvs-brand-neutral-dark: var(--cnvs-base-palette-neutral-700); /* use --cnvs-brand-neutral-700 instead */
+  --cnvs-brand-neutral-base: var(--cnvs-base-palette-neutral-600); /* use --cnvs-brand-neutral-600 instead */
+  --cnvs-brand-neutral-lightest: var(--cnvs-base-palette-neutral-25); /* use --cnvs-brand-neutral-25 instead */
+
+  --cnvs-brand-success-light: var(--cnvs-base-palette-green-200); /* use --cnvs-brand-success-200 instead */
+  --cnvs-brand-success-accent: var(--cnvs-base-palette-neutral-0); /* use --cnvs-brand-neutral-0 instead */
+  --cnvs-brand-success-darkest: var(--cnvs-base-palette-green-800); /* use --cnvs-brand-success-800 instead */
+  --cnvs-brand-success-dark: var(--cnvs-base-palette-green-700); /* use --cnvs-brand-success-700 instead */
+  --cnvs-brand-success-lighter: var(--cnvs-base-palette-green-50); /* use --cnvs-brand-success-50 instead */
+  --cnvs-brand-success-lightest: var(--cnvs-base-palette-green-25); /* use --cnvs-brand-success-25 instead */
+  --cnvs-brand-success-base: var(--cnvs-base-palette-green-600); /* use --cnvs-brand-success-600 instead */
+
+  --cnvs-brand-alert-light: var(--cnvs-base-palette-amber-200); /* use --cnvs-brand-caution-200 instead */
+  --cnvs-brand-alert-accent: var(--cnvs-base-palette-neutral-950); /* use --cnvs-brand-neutral-950 instead */
+  --cnvs-brand-alert-darkest: var(--cnvs-base-palette-amber-600); /* use --cnvs-brand-caution-600 instead */
+  --cnvs-brand-alert-dark: var(--cnvs-base-palette-amber-500); /* use --cnvs-brand-caution-500 instead */
+  --cnvs-brand-alert-lightest: var(--cnvs-base-palette-amber-25); /* use --cnvs-brand-caution-25 instead */
+  --cnvs-brand-alert-lighter: var(--cnvs-base-palette-amber-50); /* use --cnvs-brand-caution-50 instead */
+  --cnvs-brand-alert-base: var(--cnvs-base-palette-amber-400); /* use --cnvs-brand-caution-400 instead */
+
+  --cnvs-brand-error-light: var(--cnvs-base-palette-red-200); /* use --cnvs-brand-critical-200 instead */
+  --cnvs-brand-error-lighter: var(--cnvs-base-palette-red-50); /* use --cnvs-brand-critical-50 instead */
+  --cnvs-brand-error-accent: var(--cnvs-base-palette-neutral-0); /* use --cnvs-brand-neutral-0 instead */
+  --cnvs-brand-error-darkest: var(--cnvs-base-palette-red-800); /* use --cnvs-brand-critical-800 instead */
+  --cnvs-brand-error-dark: var(--cnvs-base-palette-red-700); /* use --cnvs-brand-critical-700 instead */
+  --cnvs-brand-error-lightest: var(--cnvs-base-palette-red-25); /* use --cnvs-brand-critical-25 instead */
+  --cnvs-brand-error-base: var(--cnvs-base-palette-red-600); /* use --cnvs-brand-critical-600 instead */
+
+  --cnvs-brand-primary-light: var(--cnvs-base-palette-blue-200); /* use --cnvs-brand-primary-200 instead */
+  --cnvs-brand-primary-lighter: var(--cnvs-base-palette-blue-50); /* use --cnvs-brand-primary-50 instead */
+  --cnvs-brand-primary-accent: var(--cnvs-base-palette-neutral-0); /* use --cnvs-brand-neutral-0 instead */
+  --cnvs-brand-primary-dark: var(--cnvs-base-palette-blue-700); /* use --cnvs-brand-primary-700 instead */
+  --cnvs-brand-primary-darkest: var(--cnvs-base-palette-blue-800); /* use --cnvs-brand-primary-800 instead */
+  --cnvs-brand-primary-lightest: var(--cnvs-base-palette-blue-25); /* use --cnvs-brand-primary-25 instead */
+  --cnvs-brand-primary-base: var(--cnvs-base-palette-blue-600); /* use --cnvs-brand-primary-600 instead */
+}

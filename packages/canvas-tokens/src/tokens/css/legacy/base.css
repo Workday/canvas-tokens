@@ -1,0 +1,208 @@
+/*
+This file contains the legacy base CSS variables for the Canvas design system.
+It is provided for backward compatibility and should not be used in new projects.
+Variables have been removed in v5 and should be migrated to a new token.
+*/
+
+:root {
+  --cnvs-base-opacity-250: 0.2; /* use --cnvs-base-opacity-200 instead */
+  --cnvs-base-opacity-300: 0.4; /* use --cnvs-base-opacity-400 instead */
+  --cnvs-base-opacity-500: 0.84; /* use --cnvs-base-opacity-840 instead */
+  --cnvs-base-palette-cinnamon-100: #ffefee; /* use --cnvs-base-palette-red-50 instead */
+  --cnvs-base-palette-cinnamon-200: #fcc9c5; /* use --cnvs-base-palette-red-100 instead */
+  --cnvs-base-palette-cinnamon-300: #ff867d; /* use --cnvs-base-palette-red-300 instead */
+  --cnvs-base-palette-cinnamon-400: #ff5347; /* use --cnvs-base-palette-red-400 instead */
+  --cnvs-base-palette-cinnamon-500: #de2e21; /* use --cnvs-base-palette-red-600 instead */
+  --cnvs-base-palette-cinnamon-600: #a31b12; /* use --cnvs-base-palette-red-700 instead */
+  --cnvs-base-palette-peach-100: #fff3f0; /* use --cnvs-base-palette-coral-50 instead */
+  --cnvs-base-palette-peach-200: #ffc2b3; /* use --cnvs-base-palette-coral-200 instead */
+  --cnvs-base-palette-peach-300: #ff957a; /* use --cnvs-base-palette-coral-300 instead */
+  --cnvs-base-palette-peach-400: #ff643d; /* use --cnvs-base-palette-coral-400 instead */
+  --cnvs-base-palette-peach-500: #de4721; /* use --cnvs-base-palette-coral-600 instead */
+  --cnvs-base-palette-peach-600: #b53413; /* use --cnvs-base-palette-coral-700 instead */
+  --cnvs-base-palette-chili-mango-100: #ffe6d9; /* use --cnvs-base-palette-coral-100 instead */
+  --cnvs-base-palette-chili-mango-200: #ffc7ab; /* use --cnvs-base-palette-coral-200 instead */
+  --cnvs-base-palette-chili-mango-300: #ff9b69; /* use --cnvs-base-palette-coral-300 instead */
+  --cnvs-base-palette-chili-mango-400: #ff671b; /* use --cnvs-base-palette-coral-500 instead */
+  --cnvs-base-palette-chili-mango-500: #e04b00; /* use --cnvs-base-palette-coral-500 instead */
+  --cnvs-base-palette-chili-mango-600: #a33600; /* use --cnvs-base-palette-coral-700 instead */
+  --cnvs-base-palette-cantaloupe-100: #ffeed9; /* use --cnvs-base-palette-amber-50 instead */
+  --cnvs-base-palette-cantaloupe-200: #fcd49f; /* use --cnvs-base-palette-amber-100 instead */
+  --cnvs-base-palette-cantaloupe-300: #ffbc63; /* use --cnvs-base-palette-amber-200 instead */
+  --cnvs-base-palette-cantaloupe-400: #ffa126; /* use --cnvs-base-palette-amber-300 instead */
+  --cnvs-base-palette-cantaloupe-500: #f38b00; /* use --cnvs-base-palette-amber-300 instead */
+  --cnvs-base-palette-cantaloupe-600: #c06c00; /* use --cnvs-base-palette-amber-500 instead */
+  --cnvs-base-palette-sour-lemon-100: #fff9e6; /* use --cnvs-base-palette-amber-25 instead */
+  --cnvs-base-palette-sour-lemon-200: #ffecab; /* use --cnvs-base-palette-amber-100 instead */
+  --cnvs-base-palette-sour-lemon-300: #ffda61; /* use --cnvs-base-palette-amber-200 instead */
+  --cnvs-base-palette-sour-lemon-400: #ffc629; /* use --cnvs-base-palette-amber-300 instead */
+  --cnvs-base-palette-sour-lemon-500: #ebb400; /* use --cnvs-base-palette-amber-300 instead */
+  --cnvs-base-palette-sour-lemon-600: #bd9100; /* use --cnvs-base-palette-amber-500 instead */
+  --cnvs-base-palette-juicy-pear-100: #f7fae6; /* use --cnvs-base-palette-amber-25 instead */
+  --cnvs-base-palette-juicy-pear-200: #e2f391; /* use --cnvs-base-palette-amber-100 instead */
+  --cnvs-base-palette-juicy-pear-300: #c4de40; /* use --cnvs-base-palette-amber-200 instead */
+  --cnvs-base-palette-juicy-pear-400: #a8c224; /* use --cnvs-base-palette-amber-200 instead */
+  --cnvs-base-palette-juicy-pear-500: #8ea618; /* use --cnvs-base-palette-green-500 instead */
+  --cnvs-base-palette-juicy-pear-600: #687818; /* use --cnvs-base-palette-green-700 instead */
+  --cnvs-base-palette-kiwi-100: #ecfcd7; /* use --cnvs-base-palette-green-50 instead */
+  --cnvs-base-palette-kiwi-200: #caf593; /* use --cnvs-base-palette-green-100 instead */
+  --cnvs-base-palette-kiwi-300: #a7e05c; /* use --cnvs-base-palette-green-200 instead */
+  --cnvs-base-palette-kiwi-400: #77bc1f; /* use --cnvs-base-palette-green-500 instead */
+  --cnvs-base-palette-kiwi-500: #609915; /* use --cnvs-base-palette-green-500 instead */
+  --cnvs-base-palette-kiwi-600: #537824; /* use --cnvs-base-palette-green-700 instead */
+  --cnvs-base-palette-green-apple-100: #ebfff0; /* use --cnvs-base-palette-green-50 instead */
+  --cnvs-base-palette-green-apple-200: #acf5be; /* use --cnvs-base-palette-green-100 instead */
+  --cnvs-base-palette-green-apple-300: #5fe380; /* use --cnvs-base-palette-green-200 instead */
+  --cnvs-base-palette-green-apple-400: #43c463; /* use --cnvs-base-palette-green-600 instead */
+  --cnvs-base-palette-green-apple-500: #319c4c; /* use --cnvs-base-palette-green-700 instead */
+  --cnvs-base-palette-green-apple-600: #217a37; /* use --cnvs-base-palette-green-800 instead */
+  --cnvs-base-palette-watermelon-100: #ebfdf8; /* use --cnvs-base-palette-teal-25 instead */
+  --cnvs-base-palette-watermelon-200: #b7edde; /* use --cnvs-base-palette-teal-100 instead */
+  --cnvs-base-palette-watermelon-300: #65ccaf; /* use --cnvs-base-palette-green-100 instead */
+  --cnvs-base-palette-watermelon-400: #12a67c; /* use --cnvs-base-palette-green-600 instead */
+  --cnvs-base-palette-watermelon-500: #0c7a5b; /* use --cnvs-base-palette-green-700 instead */
+  --cnvs-base-palette-watermelon-600: #00573e; /* use --cnvs-base-palette-green-800 instead */
+  --cnvs-base-palette-jewel-100: #ebfdff; /* use --cnvs-base-palette-teal-25 instead */
+  --cnvs-base-palette-jewel-200: #acecf3; /* use --cnvs-base-palette-teal-200 instead */
+  --cnvs-base-palette-jewel-300: #44c8d7; /* use --cnvs-base-palette-teal-400 instead */
+  --cnvs-base-palette-jewel-400: #1ea4b3; /* use --cnvs-base-palette-teal-500 instead */
+  --cnvs-base-palette-jewel-500: #1a818c; /* use --cnvs-base-palette-teal-600 instead */
+  --cnvs-base-palette-jewel-600: #156973; /* use --cnvs-base-palette-teal-700 instead */
+  --cnvs-base-palette-toothpaste-100: #d7f1fc; /* use --cnvs-base-palette-azure-50 instead */
+  --cnvs-base-palette-toothpaste-200: #99e0ff; /* use --cnvs-base-palette-azure-200 instead */
+  --cnvs-base-palette-toothpaste-300: #40b4e5; /* use --cnvs-base-palette-azure-300 instead */
+  --cnvs-base-palette-toothpaste-400: #1894c9; /* use --cnvs-base-palette-azure-500 instead */
+  --cnvs-base-palette-toothpaste-500: #0271a1; /* use --cnvs-base-palette-azure-700 instead */
+  --cnvs-base-palette-toothpaste-600: #005b82; /* use --cnvs-base-palette-azure-800 instead */
+  --cnvs-base-palette-blueberry-100: #d7eafc; /* use --cnvs-base-palette-blue-100 instead */
+  --cnvs-base-palette-blueberry-200: #a6d2ff; /* use --cnvs-base-palette-blue-200 instead */
+  --cnvs-base-palette-blueberry-300: #40a0ff; /* use --cnvs-base-palette-blue-400 instead */
+  --cnvs-base-palette-blueberry-400: #0875e1; /* use --cnvs-base-palette-blue-600 instead */
+  --cnvs-base-palette-blueberry-500: #005cb9; /* use --cnvs-base-palette-blue-700 instead */
+  --cnvs-base-palette-blueberry-600: #004387; /* use --cnvs-base-palette-blue-800 instead */
+  --cnvs-base-palette-plum-100: #e6f1ff; /* use --cnvs-base-palette-blue-100 instead */
+  --cnvs-base-palette-plum-200: #a6cdff; /* use --cnvs-base-palette-blue-200 instead */
+  --cnvs-base-palette-plum-300: #529bfa; /* use --cnvs-base-palette-blue-300 instead */
+  --cnvs-base-palette-plum-400: #3881e1; /* use --cnvs-base-palette-blue-400 instead */
+  --cnvs-base-palette-plum-500: #3166ab; /* use --cnvs-base-palette-blue-500 instead */
+  --cnvs-base-palette-plum-600: #264a7a; /* use --cnvs-base-palette-blue-600 instead */
+  --cnvs-base-palette-berry-smoothie-100: #e8edff; /* use --cnvs-base-palette-indigo-50 instead */
+  --cnvs-base-palette-berry-smoothie-200: #c2cfff; /* use --cnvs-base-palette-indigo-200 instead */
+  --cnvs-base-palette-berry-smoothie-300: #7891ff; /* use --cnvs-base-palette-indigo-400 instead */
+  --cnvs-base-palette-berry-smoothie-400: #5e77e6; /* use --cnvs-base-palette-blue-500 instead */
+  --cnvs-base-palette-berry-smoothie-500: #4b5eb3; /* use --cnvs-base-palette-blue-700 instead */
+  --cnvs-base-palette-berry-smoothie-600: #3b4987; /* use --cnvs-base-palette-blue-800 instead */
+  --cnvs-base-palette-blackberry-100: #f0f0ff; /* use --cnvs-base-palette-indigo-25 instead */
+  --cnvs-base-palette-blackberry-200: #c3c2ff; /* use --cnvs-base-palette-indigo-200 instead */
+  --cnvs-base-palette-blackberry-300: #8483e6; /* use --cnvs-base-palette-indigo-400 instead */
+  --cnvs-base-palette-blackberry-400: #5c59e6; /* use --cnvs-base-palette-indigo-500 instead */
+  --cnvs-base-palette-blackberry-500: #413fcc; /* use --cnvs-base-palette-indigo-700 instead */
+  --cnvs-base-palette-blackberry-600: #2e2d91; /* use --cnvs-base-palette-indigo-900 instead */
+  --cnvs-base-palette-island-punch-100: #f5f0ff; /* use --cnvs-base-palette-purple-25 instead */
+  --cnvs-base-palette-island-punch-200: #d2befa; /* use --cnvs-base-palette-purple-200 instead */
+  --cnvs-base-palette-island-punch-300: #a88ae6; /* use --cnvs-base-palette-purple-500 instead */
+  --cnvs-base-palette-island-punch-400: #8660d1; /* use --cnvs-base-palette-purple-500 instead */
+  --cnvs-base-palette-island-punch-500: #6345a1; /* use --cnvs-base-palette-purple-700 instead */
+  --cnvs-base-palette-island-punch-600: #503882; /* use --cnvs-base-palette-purple-800 instead */
+  --cnvs-base-palette-grape-soda-100: #feebff; /* use --cnvs-base-palette-magenta-50 instead */
+  --cnvs-base-palette-grape-soda-200: #fac0ff; /* use --cnvs-base-palette-magenta-200 instead */
+  --cnvs-base-palette-grape-soda-300: #de8ae6; /* use --cnvs-base-palette-purple-400 instead */
+  --cnvs-base-palette-grape-soda-400: #c860d1; /* use --cnvs-base-palette-purple-500 instead */
+  --cnvs-base-palette-grape-soda-500: #97499e; /* use --cnvs-base-palette-purple-600 instead */
+  --cnvs-base-palette-grape-soda-600: #7c3882; /* use --cnvs-base-palette-purple-800 instead */
+  --cnvs-base-palette-pomegranate-100: #ffebf3; /* use --cnvs-base-palette-magenta-50 instead */
+  --cnvs-base-palette-pomegranate-200: #ffbdd6; /* use --cnvs-base-palette-magenta-100 instead */
+  --cnvs-base-palette-pomegranate-300: #ff5c9a; /* use --cnvs-base-palette-magenta-500 instead */
+  --cnvs-base-palette-pomegranate-400: #f31167; /* use --cnvs-base-palette-magenta-400 instead */
+  --cnvs-base-palette-pomegranate-500: #c70550; /* use --cnvs-base-palette-red-700 instead */
+  --cnvs-base-palette-pomegranate-600: #99003a; /* use --cnvs-base-palette-red-800 instead */
+  --cnvs-base-palette-fruit-punch-100: #ffeeee; /* use --cnvs-base-palette-red-25 instead */
+  --cnvs-base-palette-fruit-punch-200: #ffbdbd; /* use --cnvs-base-palette-red-200 instead */
+  --cnvs-base-palette-fruit-punch-300: #ff7e7e; /* use --cnvs-base-palette-red-300 instead */
+  --cnvs-base-palette-fruit-punch-400: #ff4c4c; /* use --cnvs-base-palette-red-400 instead */
+  --cnvs-base-palette-fruit-punch-500: #e12f2f; /* use --cnvs-base-palette-red-400 instead */
+  --cnvs-base-palette-fruit-punch-600: #b82828; /* use --cnvs-base-palette-red-700 instead */
+  --cnvs-base-palette-root-beer-100: #faf3f0; /* use --cnvs-base-palette-coral-25 instead */
+  --cnvs-base-palette-root-beer-200: #ebd7cf; /* use --cnvs-base-palette-coral-100 instead */
+  --cnvs-base-palette-root-beer-300: #dcbbad; /* use --cnvs-base-palette-coral-200 instead */
+  --cnvs-base-palette-root-beer-400: #ba9a8c; /* use --cnvs-base-palette-coral-200 instead */
+  --cnvs-base-palette-root-beer-500: #8c7266; /* use --cnvs-base-palette-amber-900 instead */
+  --cnvs-base-palette-root-beer-600: #664d42; /* use --cnvs-base-palette-amber-950 instead */
+  --cnvs-base-palette-toasted-marshmallow-100: #fdf6e6; /* use --cnvs-base-palette-amber-25 instead */
+  --cnvs-base-palette-toasted-marshmallow-200: #ebd6a9; /* use --cnvs-base-palette-orange-100 instead */
+  --cnvs-base-palette-toasted-marshmallow-300: #e6bf6c; /* use --cnvs-base-palette-orange-200 instead */
+  --cnvs-base-palette-toasted-marshmallow-400: #cc9e3b; /* use --cnvs-base-palette-orange-300 instead */
+  --cnvs-base-palette-toasted-marshmallow-500: #b37f10; /* use --cnvs-base-palette-amber-500 instead */
+  --cnvs-base-palette-toasted-marshmallow-600: #8c6000; /* use --cnvs-base-palette-amber-600 instead */
+  --cnvs-base-palette-licorice-100: #a1aab3; /* use --cnvs-base-palette-slate-400 instead */
+  --cnvs-base-palette-licorice-200: #7b858f; /* use --cnvs-base-palette-slate-500 instead */
+  --cnvs-base-palette-licorice-300: #5e6a75; /* use --cnvs-base-palette-slate-600 instead */
+  --cnvs-base-palette-licorice-400: #4a5561; /* use --cnvs-base-palette-slate-700 instead */
+  --cnvs-base-palette-licorice-500: #333d47; /* use --cnvs-base-palette-slate-800 instead */
+  --cnvs-base-palette-licorice-600: #1f262e; /* use --cnvs-base-palette-slate-900 instead */
+  --cnvs-base-palette-soap-100: #f6f7f8; /* use --cnvs-base-palette-slate-25 instead */
+  --cnvs-base-palette-soap-200: #f0f1f2; /* use --cnvs-base-palette-slate-50 instead */
+  --cnvs-base-palette-soap-300: #e8ebed; /* use --cnvs-base-palette-slate-100 instead */
+  --cnvs-base-palette-soap-400: #dfe2e6; /* use --cnvs-base-palette-slate-200 instead */
+  --cnvs-base-palette-soap-500: #ced3d9; /* use --cnvs-base-palette-slate-300 instead */
+  --cnvs-base-palette-soap-600: #b9c0c7; /* use --cnvs-base-palette-slate-300 instead */
+  --cnvs-base-palette-french-vanilla-100: #ffffff; /* use --cnvs-base-palette-neutral-0 instead */
+  --cnvs-base-palette-french-vanilla-200: #ebebeb; /* use --cnvs-base-palette-neutral-100 instead */
+  --cnvs-base-palette-french-vanilla-300: #d4d4d4; /* use --cnvs-base-palette-neutral-200 instead */
+  --cnvs-base-palette-french-vanilla-400: #bdbdbd; /* use --cnvs-base-palette-neutral-300 instead */
+  --cnvs-base-palette-french-vanilla-500: #a6a6a6; /* use --cnvs-base-palette-neutral-400 instead */
+  --cnvs-base-palette-french-vanilla-600: #8f8f8f; /* use --cnvs-base-palette-neutral-500 instead */
+  --cnvs-base-palette-black-pepper-100: #787878; /* use --cnvs-base-palette-neutral-500 instead */
+  --cnvs-base-palette-black-pepper-200: #616161; /* use --cnvs-base-palette-neutral-700 instead */
+  --cnvs-base-palette-black-pepper-300: #494949; /* use --cnvs-base-palette-neutral-900 instead */
+  --cnvs-base-palette-black-pepper-400: #333333; /* use --cnvs-base-palette-neutral-950 instead */
+  --cnvs-base-palette-black-pepper-500: #1e1e1e; /* use --cnvs-base-palette-neutral-975 instead */
+  --cnvs-base-palette-black-pepper-600: #000000; /* use --cnvs-base-palette-neutral-1000 instead */
+  --cnvs-base-palette-coconut-100: #f0eeee; /* No close equivalent in the new system */
+  --cnvs-base-palette-coconut-200: #e3dfdf; /* No close equivalent in the new system */
+  --cnvs-base-palette-coconut-300: #d1cbcc; /* No close equivalent in the new system */
+  --cnvs-base-palette-coconut-400: #b3acac; /* No close equivalent in the new system */
+  --cnvs-base-palette-coconut-500: #9e9595; /* No close equivalent in the new system */
+  --cnvs-base-palette-coconut-600: #8f8687; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-100: #7a7374; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-200: #706869; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-300: #5e5757; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-400: #4a4242; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-500: #352f2f; /* No close equivalent in the new system */
+  --cnvs-base-palette-cappuccino-600: #231f20; /* No close equivalent in the new system */
+  --cnvs-base-unit: 0.25rem; /* Use --cnvs-base-size-50 instead */
+  --cnvs-base-extended-palette-dragon-fruit-100: #fbf5ff; /* No close equivalent in the new system */
+  --cnvs-base-extended-palette-dragon-fruit-200: #f1d5ff; /* No close equivalent in the new system */
+  --cnvs-base-extended-palette-dragon-fruit-300: #736bff; /* No close equivalent in the new system */
+  --cnvs-base-extended-palette-dragon-fruit-400: #5f4ae6; /* No close equivalent in the new system */
+  --cnvs-base-extended-palette-dragon-fruit-500: #4e3ec2; /* No close equivalent in the new system */
+  --cnvs-base-extended-palette-dragon-fruit-600: #272077; /* No close equivalent in the new system */
+  --cnvs-base-font-size-25: 0.625rem; /* use --cnvs-sys-font-size-subtext-sm instead */
+  --cnvs-base-font-size-50: 0.75rem; /* use --cnvs-sys-font-size-subtext-md instead */
+  --cnvs-base-font-size-75: 0.875rem; /* use --cnvs-sys-font-size-subtext-lg instead */
+  --cnvs-base-font-size-100: 1rem; /* use --cnvs-sys-font-size-body-sm instead */
+  --cnvs-base-font-size-125: 1.125rem; /* use --cnvs-sys-font-size-body-md instead */
+  --cnvs-base-font-size-150: 1.25rem; /* use --cnvs-sys-font-size-body-lg instead */
+  --cnvs-base-font-size-200: 1.5rem; /* use --cnvs-sys-font-size-heading-sm instead */
+  --cnvs-base-font-size-250: 1.75rem; /* use --cnvs-sys-font-size-heading-md instead */
+  --cnvs-base-font-size-300: 2rem; /* use --cnvs-sys-font-size-heading-lg instead */
+  --cnvs-base-font-size-400: 2.5rem; /* use --cnvs-sys-font-size-title-sm instead */
+  --cnvs-base-font-size-500: 3rem; /* use --cnvs-sys-font-size-title-md instead */
+  --cnvs-base-font-size-600: 3.5rem; /* use --cnvs-sys-font-size-title-lg instead */
+  --cnvs-base-font-size-750: 4.5rem; /* use --cnvs-base-size-900 instead */
+  --cnvs-base-font-size-900: 5.5rem; /* use --cnvs-base-size-1100 instead */
+  --cnvs-base-font-size-1050: 6.5rem; /* use --cnvs-base-size-1300 instead */
+  --cnvs-base-line-height-50: 1rem; /* use --cnvs-sys-line-height-subtext-sm instead */
+  --cnvs-base-line-height-100: 1.25rem; /* use --cnvs-sys-line-height-subtext-md instead */
+  --cnvs-base-line-height-150: 1.5rem; /* use --cnvs-sys-line-height-subtext-lg instead */
+  --cnvs-base-line-height-200: 1.75rem; /* use --cnvs-sys-line-height-body-sm instead */
+  --cnvs-base-line-height-250: 2rem; /* use --cnvs-sys-line-height-body-md instead */
+  --cnvs-base-line-height-300: 2.25rem; /* use --cnvs-sys-line-height-body-lg instead */
+  --cnvs-base-line-height-350: 2.5rem; /* use --cnvs-sys-line-height-heading-sm instead */
+  --cnvs-base-line-height-400: 3rem; /* use --cnvs-sys-line-height-heading-md instead */
+  --cnvs-base-line-height-500: 3.5rem; /* use --cnvs-sys-line-height-heading-lg instead */
+  --cnvs-base-line-height-600: 4rem; /* use --cnvs-sys-line-height-title-sm instead */
+  --cnvs-base-line-height-750: 4.5rem; /* use --cnvs-sys-line-height-title-md instead */
+  --cnvs-base-line-height-900: 5.5rem; /* use --cnvs-sys-line-height-title-lg instead */
+  --cnvs-base-line-height-1050: 6.5rem; /* use --cnvs-base-size-1300 instead */
+}
