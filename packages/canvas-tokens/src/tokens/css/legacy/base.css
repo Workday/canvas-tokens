@@ -177,32 +177,32 @@ Variables have been removed in v5 and should be migrated to a new token.
   --cnvs-base-extended-palette-dragon-fruit-400: #5f4ae6; /* No close equivalent in the new system */
   --cnvs-base-extended-palette-dragon-fruit-500: #4e3ec2; /* No close equivalent in the new system */
   --cnvs-base-extended-palette-dragon-fruit-600: #272077; /* No close equivalent in the new system */
-  --cnvs-base-font-size-25: 0.625rem; /* use --cnvs-system-font-size-subtext-sm instead */
-  --cnvs-base-font-size-50: 0.75rem; /* use --cnvs-system-font-size-subtext-md instead */
-  --cnvs-base-font-size-75: 0.875rem; /* use --cnvs-system-font-size-subtext-lg instead */
-  --cnvs-base-font-size-100: 1rem; /* use --cnvs-system-font-size-body-sm instead */
-  --cnvs-base-font-size-125: 1.125rem; /* use --cnvs-system-font-size-body-md instead */
-  --cnvs-base-font-size-150: 1.25rem; /* use --cnvs-system-font-size-body-lg instead */
-  --cnvs-base-font-size-200: 1.5rem; /* use --cnvs-system-font-size-heading-sm instead */
-  --cnvs-base-font-size-250: 1.75rem; /* use --cnvs-system-font-size-heading-md instead */
-  --cnvs-base-font-size-300: 2rem; /* use --cnvs-system-font-size-heading-lg instead */
-  --cnvs-base-font-size-400: 2.5rem; /* use --cnvs-system-font-size-title-sm instead */
-  --cnvs-base-font-size-500: 3rem; /* use --cnvs-system-font-size-title-md instead */
-  --cnvs-base-font-size-600: 3.5rem; /* use --cnvs-system-font-size-title-lg instead */
+  --cnvs-base-font-size-25: 0.625rem; /* use --cnvs-sys-font-size-subtext-sm instead */
+  --cnvs-base-font-size-50: 0.75rem; /* use --cnvs-sys-font-size-subtext-md instead */
+  --cnvs-base-font-size-75: 0.875rem; /* use --cnvs-sys-font-size-subtext-lg instead */
+  --cnvs-base-font-size-100: 1rem; /* use --cnvs-sys-font-size-body-sm instead */
+  --cnvs-base-font-size-125: 1.125rem; /* use --cnvs-sys-font-size-body-md instead */
+  --cnvs-base-font-size-150: 1.25rem; /* use --cnvs-sys-font-size-body-lg instead */
+  --cnvs-base-font-size-200: 1.5rem; /* use --cnvs-sys-font-size-heading-sm instead */
+  --cnvs-base-font-size-250: 1.75rem; /* use --cnvs-sys-font-size-heading-md instead */
+  --cnvs-base-font-size-300: 2rem; /* use --cnvs-sys-font-size-heading-lg instead */
+  --cnvs-base-font-size-400: 2.5rem; /* use --cnvs-sys-font-size-title-sm instead */
+  --cnvs-base-font-size-500: 3rem; /* use --cnvs-sys-font-size-title-md instead */
+  --cnvs-base-font-size-600: 3.5rem; /* use --cnvs-sys-font-size-title-lg instead */
   --cnvs-base-font-size-750: 4.5rem; /* use --cnvs-base-size-900 instead */
   --cnvs-base-font-size-900: 5.5rem; /* use --cnvs-base-size-1100 instead */
   --cnvs-base-font-size-1050: 6.5rem; /* use --cnvs-base-size-1300 instead */
-  --cnvs-base-line-height-50: 1rem; /* use --cnvs-system-line-height-subtext-sm instead */
-  --cnvs-base-line-height-100: 1.25rem; /* use --cnvs-system-line-height-subtext-md instead */
-  --cnvs-base-line-height-150: 1.5rem; /* use --cnvs-system-line-height-subtext-lg instead */
-  --cnvs-base-line-height-200: 1.75rem; /* use --cnvs-system-line-height-body-sm instead */
-  --cnvs-base-line-height-250: 2rem; /* use --cnvs-system-line-height-body-md instead */
-  --cnvs-base-line-height-300: 2.25rem; /* use --cnvs-system-line-height-body-lg instead */
-  --cnvs-base-line-height-350: 2.5rem; /* use --cnvs-system-line-height-heading-sm instead */
-  --cnvs-base-line-height-400: 3rem; /* use --cnvs-system-line-height-heading-md instead */
-  --cnvs-base-line-height-500: 3.5rem; /* use --cnvs-system-line-height-heading-lg instead */
-  --cnvs-base-line-height-600: 4rem; /* use --cnvs-system-line-height-title-sm instead */
-  --cnvs-base-line-height-750: 4.5rem; /* use --cnvs-system-line-height-title-md instead */
-  --cnvs-base-line-height-900: 5.5rem; /* use --cnvs-system-line-height-title-lg instead */
+  --cnvs-base-line-height-50: 1rem; /* use --cnvs-sys-line-height-subtext-sm instead */
+  --cnvs-base-line-height-100: 1.25rem; /* use --cnvs-sys-line-height-subtext-md instead */
+  --cnvs-base-line-height-150: 1.5rem; /* use --cnvs-sys-line-height-subtext-lg instead */
+  --cnvs-base-line-height-200: 1.75rem; /* use --cnvs-sys-line-height-body-sm instead */
+  --cnvs-base-line-height-250: 2rem; /* use --cnvs-sys-line-height-body-md instead */
+  --cnvs-base-line-height-300: 2.25rem; /* use --cnvs-sys-line-height-body-lg instead */
+  --cnvs-base-line-height-350: 2.5rem; /* use --cnvs-sys-line-height-heading-sm instead */
+  --cnvs-base-line-height-400: 3rem; /* use --cnvs-sys-line-height-heading-md instead */
+  --cnvs-base-line-height-500: 3.5rem; /* use --cnvs-sys-line-height-heading-lg instead */
+  --cnvs-base-line-height-600: 4rem; /* use --cnvs-sys-line-height-title-sm instead */
+  --cnvs-base-line-height-750: 4.5rem; /* use --cnvs-sys-line-height-title-md instead */
+  --cnvs-base-line-height-900: 5.5rem; /* use --cnvs-sys-line-height-title-lg instead */
   --cnvs-base-line-height-1050: 6.5rem; /* use --cnvs-base-size-1300 instead */
 }
