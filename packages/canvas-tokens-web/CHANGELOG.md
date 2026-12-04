@@ -1,5 +1,17 @@
 # @workday/canvas-tokens-web
 
+## 5.1.0
+
+### Minor Changes
+
+- ### Tokens
+
+  - feat: Add legacy css files with removed in v5 tokens as separated folder
+    ([#399](https://github.com/Workday/canvas-tokens/pull/399))
+    ([@RayRedGoose](https://github.com/RayRedGoose), [@Copilot](https://github.com/Copilot)) Legacy
+    CSS files have been added with removed CSS variables to support pre and v14 CK consumers. The
+    token is added.
+
 ## 5.0.1
 
 ### Patch Changes
