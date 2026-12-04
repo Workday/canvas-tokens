@@ -120,6 +120,11 @@ transforms.forEach(transform => StyleDictionary.registerTransform(transform));
 const build = async () => {
   await config.buildAllPlatforms();
 
+  // Legacy CSS is hand-authored, so it is only copied (not generated)
+  fs.cpSync('src/tokens/css/legacy', '../canvas-tokens-web/css/legacy', {
+    recursive: true,
+  });
+
   // The `import` condition of the package exports points at these files, so Node must read them as ESM
   fs.writeFileSync('../canvas-tokens-web/dist/es6/package.json', '{"type": "module"}\n');
 

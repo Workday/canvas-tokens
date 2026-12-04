@@ -3,3 +3,6 @@
 *.yml
 node_modules
 CHANGELOG.md
+
+# Legacy CSS is hand-formatted (token and comment on one line)
+packages/canvas-tokens/src/tokens/css/legacy
