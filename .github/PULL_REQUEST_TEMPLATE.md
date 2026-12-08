@@ -5,7 +5,8 @@
 
 ## Summary
 
-<!-- Give a brief description of what this PR does. -->
+<!-- Give a brief description of what this PR does and why. It goes into the release notes. -->
+<!-- PR title, base branch and labels: https://github.com/Workday/canvas-tokens/blob/main/CONTRIBUTING.md#pull-requests -->
 
 ## Release Category
 
@@ -21,13 +22,21 @@ notes. An example might be calling out breaking changes in a labs component or m
 that need visual regression updates. Remove this section if no additional release notes are
 required.
 
+## Checklist
+
+<!-- Check what applies. CI covers lint, build, type check, unit and visual tests. -->
+
+- [ ] The PR title is a Conventional Commit (`feat:` and `fix:` publish a release when merged)
+- [ ] Renamed or removed tokens are called out under Release Note and in the upgrade guide
+- [ ] Token value changes under `packages/canvas-tokens/src/tokens/dtcg` are also made in Figma
+
 ---
 
 <!-- For the reviewer -->
 
 ## Where Should the Reviewer Start?
 
-<!-- `packages/canvas-tokens/index.ts` -->
+<!-- `packages/canvas-tokens/build.ts` -->
 
 ## Testing Manually
 

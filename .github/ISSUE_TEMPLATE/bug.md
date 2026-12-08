@@ -17,3 +17,7 @@ about: Submit a bug report
 ### Steps to Reproduce
 
 <!-- Please provide clear steps to reproduce the issue. -->
+
+### Version
+
+<!-- The `@workday/canvas-tokens-web` version, for example 5.1.0. We patch only the latest major. -->
