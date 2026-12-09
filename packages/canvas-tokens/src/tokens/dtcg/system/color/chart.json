@@ -81,7 +81,7 @@
             "sana.canvas.tokens": {
               "modes": {
                 "dark": {
-                  "$value": "{dark.amber.400}"
+                  "$value": "{amber.400}"
                 }
               },
               "themes": {
@@ -117,7 +117,7 @@
             "sana.canvas.tokens": {
               "modes": {
                 "dark": {
-                  "$value": "{dark.amber.200}"
+                  "$value": "{amber.200}"
                 }
               },
               "themes": {
