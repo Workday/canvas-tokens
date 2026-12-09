@@ -1,5 +1,16 @@
 # @workday/canvas-tokens-web
 
+## 5.2.0
+
+### Minor Changes
+
+- ### Tokens
+
+  - feat: Update chart colors ([#401](https://github.com/Workday/canvas-tokens/pull/401))
+    ([@RayRedGoose](https://github.com/RayRedGoose), Raisa Primerova) Categorical chart color tokens
+    have been updated to match a new scale for Sana Canvas theme. Number of scale has been reduced
+    from 16 to 12 colors, loop color scale if more color needed.
+
 ## 5.1.0
 
 ### Minor Changes
