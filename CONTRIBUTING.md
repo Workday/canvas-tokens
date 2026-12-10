@@ -18,6 +18,10 @@ contribution.
 
 To make a contribution, you'll need to find or create an issue, fork the repo, make updates, and submit a PR. That can feel like a lot, but this guide will give you step-by-step directions.
 
+### Repo Layout
+
+The `cortex/` folder holds the reasons behind the project: decisions, open questions and where things stand. Start at [cortex/README.md](cortex/README.md) if you want to know why something is the way it is.
+
 ### Finding an Issue
 
 You can find all the issues for this repository in our
