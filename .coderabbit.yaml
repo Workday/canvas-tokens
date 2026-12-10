@@ -1,9 +1,10 @@
 # View CodeRabbit configuration reference: https://docs.coderabbit.ai/reference/configuration#general-settings
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
-language: "en-US"
-early_access: false
+language: 'en-US'
+# Required for slop_detection while it is early access.
+early_access: true
 reviews:
-  profile: "chill"
+  profile: 'chill'
   request_changes_workflow: false
   high_level_summary: true
   review_status: true
@@ -11,7 +12,58 @@ reviews:
   auto_review:
     enabled: true
     drafts: false
-    base_branches: ["prerelease/.*", "preminor/.*", "premajor/.*"]
-    labels: ["ready for review"]
+    base_branches: ['prerelease/.*', 'preminor/.*', 'premajor/.*']
+    labels: ['ready for review']
+  slop_detection:
+    enabled: true
+    include_all_authors: false
+    label: 'slop'
+  path_instructions:
+    - path: 'packages/canvas-tokens/src/tokens/dtcg/**/*.json'
+      instructions: |
+        Apply the "Token sources" and "Published output" rules in CODING_STANDARDS.md. Check that
+        every {reference} resolves to an existing token, keys use the DTCG $ prefix, and any
+        renamed or removed token is treated as a breaking change.
+    - path: 'packages/canvas-tokens/*.ts'
+      instructions: |
+        Transforms, filters and formats here change every published CSS and JS output. Ask for the
+        before and after diff of the build output when the pull request doesn't describe it.
+    - path: '.github/workflows/**'
+      instructions: |
+        Apply the "Figma sync and CI secrets" and "Infrastructure and CI" rules in
+        CODING_STANDARDS.md: third-party actions pinned by SHA, no write tokens in workflows that
+        run on pull requests, and no pull request code checked out under pull_request_target.
+    - path: 'scripts/utils/**/*.js'
+      instructions: |
+        Figma credentials come only from the environment and never reach logs or error messages.
+        New subprocess calls use spawn or execFile with an argv array.
+  pre_merge_checks:
+    custom_checks:
+      - name: 'Breaking token changes documented'
+        mode: 'warning'
+        instructions: |
+          If the pull request renames or removes a token, a token namespace or a CSS variable, or
+          changes the shape of the generated JS exports, its Release Note section must start with
+          "⚠️ BREAKING CHANGES:" and the base branch must be prerelease/major.
+      - name: 'Title matches release intent'
+        mode: 'warning'
+        instructions: |
+          Merging a pull request whose title starts with feat or fix publishes
+          @workday/canvas-tokens-web. Warn when a docs, test, CI or tooling-only change has a feat
+          or fix title, or when a change to published token output has a docs or chore title.
+      - name: 'Release notes sections filled in'
+        mode: 'warning'
+        instructions: |
+          The Summary and Release Category sections of the pull request template must be filled in,
+          because the release changelog is built from them.
 chat:
   auto_reply: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - 'CODING_STANDARDS.md'
+      - 'CONTRIBUTING.md'
+      - 'MAINTAINING.md'
+      - '.github/PULL_REQUEST_TEMPLATE.md'
+      - 'packages/canvas-tokens-docs/stories/TokensJSONs.mdx'

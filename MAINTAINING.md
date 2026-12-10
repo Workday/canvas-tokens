@@ -2,12 +2,7 @@
 
 ## Up & Running
 
-```sh
-# clone the repo
-git clone https://github.com/workday/canvas-tokens.git
-# install dependencies
-yarn install
-```
+Follow the [README Quick Start](README.md#quick-start).
 
 ## Building Tokens
 
@@ -36,13 +31,24 @@ yarn build-storybook
 yarn serve-storybook
 ```
 
-## Syncing with Tokens Studio
+## Syncing Tokens from Figma
 
-Our Tokens Studio config currently lives in
-[Canvas Tokens Studio](https://github.com/workday/canvas-tokens-studio/) as a single source of truth
-for design and code. Canvas Tokens uses a script to sync the token config with that repo. You can either sync by triggering the [Tokens Studio Sync](https://github.com/Workday/canvas-tokens/actions/workflows/tokens-studio-sync.yml) GitHub Action, or you can run scripts manually with a key (personal access token).
+Figma variables are the source of truth for token values. The
+[Tokens Sync automation](https://github.com/Workday/canvas-tokens/actions/workflows/figma-sync.yml)
+workflow (`figma-sync.yml`) pulls them into `packages/canvas-tokens/src/tokens/dtcg`. The earlier
+Tokens Studio sync is retired.
 
-Once the workflow has successfully completed, it will generate a pull request from the `tokens-studio-sync` branch to `main`. You will need to add more details to the PR description, such as the issue number, a human-readable summary, and the release category as these will be used in the changelog.
+### Syncing with GitHub Actions
+
+1. Run the
+   [Tokens Sync automation](https://github.com/Workday/canvas-tokens/actions/workflows/figma-sync.yml)
+   workflow and choose the branch to sync to: `main` (default), `prerelease/minor` or
+   `prerelease/major`.
+2. The workflow runs `yarn fetch-tokens` (downloads Figma variables into the git-ignored
+   `figma-raw-tokens/` folder) and `yarn parse-tokens` (regenerates the DTCG JSON files).
+3. If any token changed, it pushes a `sync-tokens-from-figma-<branch>` branch and opens a
+   `feat: Sync tokens from Figma` pull request. If nothing changed, it stops without a pull request.
+4. Fill in the pull request description before merging. The release notes come from it:
 
 ```md
 ## Issue
@@ -55,87 +61,106 @@ Description of the changes
 
 ## Release Category
 
-Infrastructure
-
+Tokens
 ```
 
-### Syncing with GitHub Actions
-
-Generally, you'll want to sync tokens with the [Tokens Studio Sync](https://github.com/Workday/canvas-tokens/actions/workflows/tokens-studio-sync.yml) action. It has everything configured to handle the sync. When you trigger the workflow, you'll choose the base branch (`main` is the default) for the pull request and which tokens you'd like to sync: `base`, `brand`, `system` or `all` (default).
+The workflow uses the `FIGMA_ACCESS_TOKEN`, `FIGMA_BASE_FILE_KEY`, `FIGMA_MAIN_FILE_KEY` and
+`GH_RW_TOKEN` repository secrets.
 
 ### Syncing Manually
 
-Syncing manually gives you more granular control over the process. If you need to edit or test something before submitting a pull request, this might be the best option.
-
-#### Getting A Key
-
-To run these scripts locally, you'll need to generate your own API key. You'll need a
-[GitHub personal access token](https://github.com/settings/tokens) with repo scope access.
-
-Once you have your key, you'll want to keep it somewhere safe. You can copy the content of the
-`.env.example` file into a new `.env` file which is ignored by git.
+To inspect a sync before opening a pull request, run the same scripts locally with your own Figma
+personal access token and the two Figma file keys. Export them in your shell rather than writing
+them to a file in the repo.
 
 ```sh
-cat .env.example > .env
+export FIGMA_ACCESS_TOKEN=<your token>
+export FIGMA_BASE_FILE_KEY=<base file key>
+export FIGMA_MAIN_FILE_KEY=<main file key>
+yarn fetch-tokens
+yarn parse-tokens
 ```
 
-Then add your GH personal access token to its respective environment variable, and
-you're good to go.
-
-#### Syncing Token Configurations
-
-```sh
-yarn tokens-config sync
-```
-
-By default, this script fetches the config files for base, brand, and system tokens from the Canvas
-Tokens Studio repo, and updates the corresponding config files in Canvas Tokens on the
-`tokens-studio-sync` branch. Base, brand, and system token updates will each be in their own commit.
-
-If you only want to update one type of tokens, you can specify it in the script.
-
-```sh
-# only sync base tokens
-yarn tokens-config sync base
-```
-
-#### Merging Configuration Updates
-
-To merge the updates, you can either manually
-[create a pull request](https://github.com/workday/canvas-tokens/compare/main...tokens-studio-sync)
-or you can run the script. The script below will create a pull request to merge the
-`tokens-studio-sync` branch into `main`. If a pull request already exists, it will fail.
-
-```sh
-yarn tokens-config create-pull
-```
-
-You can also specify a different branch to sync.
-
-```sh
-yarn yarn tokens-config create-pull prerelease/major
-```
+`yarn parse-tokens` clears and rewrites `packages/canvas-tokens/src/tokens/dtcg`, so review the diff
+before you commit. It accepts `--ignore-dark-mode` and `--rgba` (output sRGB colors instead of the
+default OKLCH).
 
 ## Testing
 
 ### Unit Tests
 
-We use [Vitest](https://vitest.dev/guide/) to unit test internal logic. To run these
-tests locally:
+We use [Vitest](https://vitest.dev/guide/) to unit test internal logic. To run these tests locally:
 
 ```sh
 yarn test
 ```
 
+Vitest picks up every `*.spec.ts` file and runs in a Node environment (`vitest.config.ts`). Today
+the specs cover the Figma token parser in `scripts/utils/token-parser/spec`, with shared fixtures in
+`fixtures.ts`. Add a spec beside the code you change. The Style Dictionary build in
+`packages/canvas-tokens` has no unit tests; `yarn build:tokens` and the visual tests cover it.
+
 ### Visual Regression Tests
 
-We use [Chromatic](https://www.chromatic.com/builds?appId=64fb84ee156f858ef9126097) for visual regression tests. Chromatic runs automatically on every pull request and requires changes to be verified before merging. When branch is merged to `main`, the baseline is updated.
+We use [Chromatic](https://www.chromatic.com/builds?appId=64fb84ee156f858ef9126097) for visual
+regression tests. Chromatic runs automatically on every pull request and requires changes to be
+verified before merging. When branch is merged to `main`, the baseline is updated.
+
+The visual test stories live in `packages/canvas-tokens-docs/stories/*/visual-testing`.
+
+## Code Style
+
+- ESLint (`.eslintrc.js`) and Prettier (`.prettierrc.js`) cover `ts` and `js` files. Run
+  `yarn lint`; CI runs it in the `check` job.
+- Markdown and MDX are formatted with Prettier (`printWidth` 100, `proseWrap: always`). Run
+  `yarn format:docs`. YAML files are excluded in `.prettierignore`.
+- Husky runs only the commitlint `commit-msg` hook. `lint-staged` is configured in `package.json`
+  but no pre-commit hook calls it; run `yarn precommit` to apply it to staged files.
+- Judgement rules for writing and reviewing code live in [CODING_STANDARDS.md](CODING_STANDARDS.md).
+
+## CI Workflows
+
+| Workflow                  | Runs on                                   | What it does                                                                                     |
+| ------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `pull-request.yml`        | Every pull request                        | Required checks: `install`, `build`, `check`, `visual-test` (Chromatic)                          |
+| `merge.yml`               | Push to `main`                            | Builds tokens and Storybook, publishes Storybook to GitHub Pages, updates the Chromatic baseline |
+| `release.yml`             | Push to `main` or `prerelease/*`, manual  | Publishes `@workday/canvas-tokens-web` (see [Publishing](#publishing))                           |
+| `forward-merge.yml`       | Push to `main`, manual                    | Merges `main` into `prerelease/major`, or opens a merge pull request                             |
+| `figma-sync.yml`          | Manual                                    | Syncs tokens from Figma (see [Syncing Tokens from Figma](#syncing-tokens-from-figma))            |
+| `enable-automerge.yml`    | Pull request labeled `automerge`          | Turns on auto-merge                                                                              |
+| `project-automations.yml` | Issue opened, reopened, closed or labeled | Moves the issue on the [Canvas Kit project board](https://github.com/orgs/Workday/projects/4)    |
+
+Workflows that use repository secrets (`GH_RW_TOKEN`, `CANVAS_BOARD_TOKEN`, the Figma secrets, npm
+OIDC) don't have them on pull requests from forks. `pull-request.yml` uses only `GITHUB_TOKEN`, so
+it runs on forks.
 
 ## Publishing
 
-Publishing is currently a manual process. But it's relatively straightforward.
+Publishing is automated by the
+[Release workflow](https://github.com/Workday/canvas-tokens/actions/workflows/release.yml)
+(`release.yml`). Only `@workday/canvas-tokens-web` is published.
 
-1. Run the [Web Release GitHub Action workflow](https://github.com/Workday/canvas-tokens/actions/workflows/release-web.yml) and choose your version override: `patch`, `minor`, or `major`.
-2. Once the action is complete, pull down the latest `main` locally.
-3. Run `yarn release` to publish to npm
-   a. You'll need a npm token to publish
+1. A push to `main`, `prerelease/minor` or `prerelease/major` runs the workflow when the head commit
+   message starts with `feat` or `fix`. Because feature and fix pull requests are squash-merged,
+   that is the pull request title.
+2. The version bump depends on the branch:
+
+| Branch             | Commit  | Release                          |
+| ------------------ | ------- | -------------------------------- |
+| `main`             | `feat:` | minor                            |
+| `main`             | `fix:`  | patch                            |
+| `prerelease/minor` | either  | minor prerelease, tagged `beta`  |
+| `prerelease/major` | either  | major prerelease, tagged `alpha` |
+
+3. The workflow uses `Workday/canvas-kit-actions/do-release` to bump the version, update the
+   changelog from the pull request's Summary, Release Category and Release Note sections, commit
+   `chore: Release @workday/canvas-tokens-web vX.Y.Z [ci skip]`, push the tag, and run
+   `yarn release` (`changeset publish`). npm authenticates through OIDC, so no npm token is needed.
+   Prereleases skip the GitHub release.
+4. A commit message containing `[skip release]` or `[ci skip]` skips publishing.
+
+To publish without a qualifying commit, run the workflow manually and choose the version override:
+`patch`, `minor` or `major`. `minor` and `major` first pull the matching `prerelease/*` branch.
+
+The workflow sets up Node 26.x but its install step passes `node_version: 24.x`; the rest of CI uses
+Node 26, the documented version.

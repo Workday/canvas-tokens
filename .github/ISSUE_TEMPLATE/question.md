@@ -1,7 +1,7 @@
 ---
 name: 🤔 Question
-label: 'question'
-about: Submit a question about CK Analytics
+labels: 'question'
+about: Submit a question about Canvas Tokens
 ---
 
 ## 🤔 Question
