@@ -27,7 +27,7 @@ export const isSanaTokens = (token: TransformedToken) =>
 
 export const isSanaDarkTokens = (token: TransformedToken) =>
   (token.filePath.includes('/base/') && token.path[0] === 'dark') ||
-  /** Every Sana token is output in dark mode: with its dark value, or its default value as a fallback */
+  // Every Sana token is output in dark mode: with its dark value, or its default value as a fallback
   isSanaTokens(token) ||
   (!(token.filePath.includes('/brand/') && token.path[1] === 'action') &&
     Boolean(token.$extensions?.['sana.canvas.tokens']?.modes?.dark));
