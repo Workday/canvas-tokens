@@ -1,5 +1,16 @@
 # @workday/canvas-tokens-web
 
+## 5.2.1
+
+### Patch Changes
+
+- ### Tokens
+
+  - fix: Update dark tokens for better theme overriding
+    ([#403](https://github.com/Workday/canvas-tokens/pull/403))
+    ([@RayRedGoose](https://github.com/RayRedGoose), Raisa Primerova) has been updated by including
+    all tokens that defined in Sana Canvas theme to prevent incorrect theme / modes merges.
+
 ## 5.2.0
 
 ### Minor Changes
